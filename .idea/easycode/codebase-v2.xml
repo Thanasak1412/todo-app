@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="com.obiscr.chatgpt.settings.EasyCodeState">
+    <option name="projectFiles" value="$PROJECT_DIR$/cmd/api/main.go;D:/Projects/todo-app/data/todos.json;D:/Projects/todo-app/internal/delivery/http/handler.go;D:/Projects/todo-app/internal/delivery/http/router.go;D:/Projects/todo-app/internal/domain/todo.go;D:/Projects/todo-app/internal/repository/todo_repository.go;D:/Projects/todo-app/internal/usecase/todo_usecase.go;D:/Projects/todo-app/README.md" />
+  </component>
+</project>
